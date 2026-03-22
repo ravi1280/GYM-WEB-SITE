@@ -1,93 +1,67 @@
 "use client";
 
-import { useEffect } from "react";
+import Link from "next/link";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
 
 export default function Home() {
     return (
         <>
-            {/* Header */}
-            <header className="header">
-                <div className="container header-container">
-                    <a href="#" className="logo">
-                        <span className="logo-icon">&#x1F4AA;</span> FITTEX
-                    </a>
-                    <nav className="nav">
-                        <ul className="nav-list">
-                            <li><a href="#home" className="active">HOME</a></li>
-                            <li><a href="#about">ABOUT US</a></li>
-                            <li><a href="#programs">PROGRAMS <span className="arrow">&#x25BC;</span></a></li>
-                            <li><a href="#pages">PAGES <span className="arrow">&#x25BC;</span></a></li>
-                            <li><a href="#blog">BLOG</a></li>
-                            <li><a href="#contact">CONTACT</a></li>
-                        </ul>
-                    </nav>
-                    <div className="header-actions">
-                        <button className="search-btn">&#x1F50D;</button>
-                        <button className="btn btn-primary">JOIN NOW &rarr;</button>
-                    </div>
-                </div>
-            </header>
+            <Header />
 
             <main>
                 {/* Hero Section */}
                 <section id="home" className="hero">
                     <div className="hero-bg"></div>
-                    <div className="container hero-container">
-                        <h1 className="hero-title">
-                            SCULPT <span className="text-highlight">YOUR</span> BODY,<br />
-                            ELEVATE <span className="text-highlight">YOUR</span> SPIRIT
-                        </h1>
-
-                        <div className="hero-content">
-                            <div className="hero-stats-left">
-                                <div className="floating-badge badge-1">
-                                    <span className="badge-icon">&#x23F1;</span>
-                                    <div className="badge-text">
-                                        <span className="badge-label">Hours</span>
-                                        <span className="badge-value">2.5</span>
-                                    </div>
+                    <div className="container modern-hero">
+                        <div className="hero-text-content">
+                            <span className="hero-badge">FITNESS REIMAGINED</span>
+                            <h1 className="hero-title-modern">
+                                SCULPT YOUR <span className="text-highlight">BODY</span>,<br />
+                                ELEVATE YOUR <span className="text-highlight">SPIRIT</span>
+                            </h1>
+                            <p className="hero-subtitle">
+                                Join the elite community of fitness enthusiasts in Sri Lanka.
+                                Experience world-class equipment, expert trainers, and a motivating atmosphere.
+                            </p>
+                            <div className="hero-cta-modern">
+                                <button className="btn btn-primary btn-lg">JOIN FITTEX NOW &rarr;</button>
+                                <button className="btn btn-outline btn-lg">WATCH VIDEO &#x25B6;</button>
+                            </div>
+                            <div className="hero-metrics">
+                                <div className="metric">
+                                    <span className="metric-value">10k+</span>
+                                    <span className="metric-label">ACTIVE MEMBERS</span>
                                 </div>
-                                <div className="floating-badge badge-2">
-                                    <span className="badge-icon">&#x1F525;</span>
-                                    <div className="badge-text">
-                                        <span className="badge-label">Kcal</span>
-                                        <span className="badge-value">580</span>
-                                    </div>
+                                <div className="metric-divider"></div>
+                                <div className="metric">
+                                    <span className="metric-value">50+</span>
+                                    <span className="metric-label">EXPERT TRAINERS</span>
                                 </div>
-                                <div className="active-members">
-                                    <div className="avatar-group">
-                                        <img src="https://i.pravatar.cc/100?img=11" alt="Member" className="avatar" />
-                                        <img src="https://i.pravatar.cc/100?img=12" alt="Member" className="avatar" />
-                                        <img src="https://i.pravatar.cc/100?img=13" alt="Member" className="avatar" />
-                                        <img src="https://i.pravatar.cc/100?img=14" alt="Member" className="avatar" />
-                                    </div>
-                                    <p><span className="text-highlight font-bold">10,000+</span> Active members</p>
+                                <div className="metric-divider"></div>
+                                <div className="metric">
+                                    <span className="metric-value">24/7</span>
+                                    <span className="metric-label">PREMIUM ACCESS</span>
                                 </div>
                             </div>
-
-                            <div className="hero-image-wrapper">
+                        </div>
+                        <div className="hero-visual-content">
+                            <div className="main-image-wrapper">
                                 <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&q=80&w=800"
-                                    alt="Bodybuilder" className="hero-image" />
-                            </div>
+                                    alt="Bodybuilder" className="hero-modern-img" />
 
-                            <div className="hero-stats-right">
-                                <div className="floating-badge badge-3">
-                                    <span className="badge-icon">&#x1F938;</span>
-                                    <div className="badge-text">
-                                        <span className="badge-label">Poses</span>
-                                        <span className="badge-value">20</span>
+                                <div className="glass-card absolute-card-1">
+                                    <span className="badge-icon">&#x1F525;</span>
+                                    <div className="glass-text">
+                                        <strong>580 Kcal</strong><br /><span>Burned today</span>
                                     </div>
                                 </div>
-                                <div className="floating-badge badge-4">
+
+                                <div className="glass-card absolute-card-2">
                                     <span className="badge-icon">&#x1F3CB;</span>
-                                    <div className="badge-text">
-                                        <span className="badge-label">Sets</span>
-                                        <span className="badge-value">8</span>
+                                    <div className="glass-text">
+                                        <strong>20 Poses</strong><br /><span>Completed</span>
                                     </div>
-                                </div>
-                                <div className="hero-cta">
-                                    <button className="btn btn-primary btn-block">TRY FOR FREE &rarr;</button>
-                                    <button className="btn btn-outline btn-block">SCHEDULE TIME &#x1F4C5;</button>
                                 </div>
                             </div>
                         </div>
@@ -102,7 +76,7 @@ export default function Home() {
                                 <span className="stat-icon">&#x1F46A;</span>
                             </div>
                             <div className="stat-info">
-                                <h3 className="stat-title">HAPPY GLOBAL<br />CUSTOMERS</h3>
+                                <h3 className="stat-title">HAPPY ISLANDWIDE<br />CUSTOMERS</h3>
                                 <span className="stat-number">850<span className="text-highlight">%</span></span>
                             </div>
                         </div>
@@ -154,7 +128,7 @@ export default function Home() {
                                 <li><span className="check-icon">&#x2714;</span> DIVERSE OFFERING</li>
                                 <li><span className="check-icon">&#x2714;</span> FITNESS FOCUS</li>
                             </ul>
-                            <button className="btn btn-primary">MORE ABOUT US &rarr;</button>
+                            <Link href="/about" className="btn btn-primary">MORE ABOUT US &rarr;</Link>
                         </div>
                     </div>
                 </section>
@@ -172,7 +146,7 @@ export default function Home() {
                                     magnis ea nec parturient, iste odio, accumsan distinctio quibusdam nonummy placeat,
                                     habitasse sit.</p>
                                 <div className="services-cta">
-                                    <button className="btn btn-primary">MORE SERVICES &rarr;</button>
+                                    <Link href="/services" className="btn btn-primary">MORE SERVICES &rarr;</Link>
                                     <button className="btn btn-outline">CONTACT US &#x1F4DE;</button>
                                 </div>
                             </div>
@@ -216,7 +190,7 @@ export default function Home() {
                         </div>
 
                         <div className="program-list">
-                            <div className="program-row">
+                            <Link href="/programs" className="program-row">
                                 <div className="pr-left">
                                     <span className="pr-num">01.</span>
                                     <div className="pr-info">
@@ -229,8 +203,8 @@ export default function Home() {
                                         className="pr-img" alt="Trainer" />
                                     <button className="pr-btn">&#x2192;</button>
                                 </div>
-                            </div>
-                            <div className="program-row">
+                            </Link>
+                            <Link href="/programs" className="program-row">
                                 <div className="pr-left">
                                     <span className="pr-num">02.</span>
                                     <div className="pr-info">
@@ -243,8 +217,8 @@ export default function Home() {
                                         className="pr-img" alt="Trainer" />
                                     <button className="pr-btn">&#x2192;</button>
                                 </div>
-                            </div>
-                            <div className="program-row">
+                            </Link>
+                            <Link href="/programs" className="program-row">
                                 <div className="pr-left">
                                     <span className="pr-num">03.</span>
                                     <div className="pr-info">
@@ -257,8 +231,8 @@ export default function Home() {
                                         className="pr-img" alt="Trainer" />
                                     <button className="pr-btn">&#x2192;</button>
                                 </div>
-                            </div>
-                            <div className="program-row">
+                            </Link>
+                            <Link href="/programs" className="program-row">
                                 <div className="pr-left">
                                     <span className="pr-num">04.</span>
                                     <div className="pr-info">
@@ -271,7 +245,7 @@ export default function Home() {
                                         className="pr-img" alt="Trainer" />
                                     <button className="pr-btn">&#x2192;</button>
                                 </div>
-                            </div>
+                            </Link>
                         </div>
                     </div>
 
@@ -290,7 +264,7 @@ export default function Home() {
                         <div className="pricing-grid">
                             {/* Basic Plan */}
                             <div className="pricing-card">
-                                <h3 className="pricing-price">$11 <span className="pricing-period">/ MONTH</span></h3>
+                                <h3 className="pricing-price">Rs. 3,500 <span className="pricing-period">/ MONTH</span></h3>
                                 <div className="pricing-divider"></div>
                                 <ul className="pricing-features">
                                     <li><span className="check-icon">&#x2714;</span> 1 Day Pass</li>
@@ -304,7 +278,7 @@ export default function Home() {
                             {/* Pro Plan */}
                             <div className="pricing-card popular">
                                 <div className="popular-badge">MOST POPULAR</div>
-                                <h3 className="pricing-price">$185 <span className="pricing-period">/ 6 MONTHS</span></h3>
+                                <h3 className="pricing-price">Rs. 55,000 <span className="pricing-period">/ 6 MONTHS</span></h3>
                                 <div className="pricing-divider"></div>
                                 <ul className="pricing-features">
                                     <li><span className="check-icon">&#x2714;</span> All Classes Included</li>
@@ -317,7 +291,7 @@ export default function Home() {
 
                             {/* Elite Plan */}
                             <div className="pricing-card">
-                                <h3 className="pricing-price">$299 <span className="pricing-period">/ 1 YEAR</span></h3>
+                                <h3 className="pricing-price">Rs. 89,000 <span className="pricing-period">/ 1 YEAR</span></h3>
                                 <div className="pricing-divider"></div>
                                 <ul className="pricing-features">
                                     <li><span className="check-icon">&#x2714;</span> All Classes Included</li>
@@ -341,28 +315,70 @@ export default function Home() {
 
                         <div className="trainers-grid">
                             <div className="trainer-card">
-                                <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?q=80&w=200&auto=format&fit=crop"
-                                    className="trainer-img" alt="Trainer 1" />
-                                <h4 className="trainer-name">ELENA GOMEZ</h4>
-                                <p className="trainer-role">COACH</p>
-                            </div>
-                            <div className="trainer-card mt-30">
-                                <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=200&auto=format&fit=crop"
-                                    className="trainer-img" alt="Trainer 2" />
-                                <h4 className="trainer-name">JOHN DOE</h4>
-                                <p className="trainer-role">MEN COACH</p>
+                                <div className="trainer-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?q=80&w=400&auto=format&fit=crop"
+                                        className="trainer-img" alt="Trainer 1" />
+                                </div>
+                                <div className="trainer-info">
+                                    <h4 className="trainer-name">KUMARI SILVA</h4>
+                                    <p className="trainer-role">HEAD COACH</p>
+                                    <p className="trainer-story">With over 12 years of experience, Kumari specializes in high-intensity interval training and holistic wellness to help you reach your peak potential.</p>
+                                </div>
                             </div>
                             <div className="trainer-card">
-                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
-                                    className="trainer-img" alt="Trainer 3" />
-                                <h4 className="trainer-name">MICHAEL DAVIS</h4>
-                                <p className="trainer-role">COACH</p>
+                                <div className="trainer-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=400&auto=format&fit=crop"
+                                        className="trainer-img" alt="Trainer 2" />
+                                </div>
+                                <div className="trainer-info">
+                                    <h4 className="trainer-name">KASUN PERERA</h4>
+                                    <p className="trainer-role">STRENGTH SPECIALIST</p>
+                                    <p className="trainer-story">A former national powerlifter, Kasun focuses on building raw strength, perfect form, and developing resilient mindsets.</p>
+                                </div>
                             </div>
-                            <div className="trainer-card mt-30">
-                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop"
-                                    className="trainer-img" alt="Trainer 4" />
-                                <h4 className="trainer-name">SARA JANE</h4>
-                                <p className="trainer-role">WOMEN COACH</p>
+                            <div className="trainer-card">
+                                <div className="trainer-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop"
+                                        className="trainer-img" alt="Trainer 3" />
+                                </div>
+                                <div className="trainer-info">
+                                    <h4 className="trainer-name">DINESH FERNANDO</h4>
+                                    <p className="trainer-role">ENDURANCE COACH</p>
+                                    <p className="trainer-story">Dinesh brings his marathon running background into the gym, focusing on stamina, cardio longevity, and functional movements.</p>
+                                </div>
+                            </div>
+                            <div className="trainer-card">
+                                <div className="trainer-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=400&auto=format&fit=crop"
+                                        className="trainer-img" alt="Trainer 4" />
+                                </div>
+                                <div className="trainer-info">
+                                    <h4 className="trainer-name">NETHMI RATHNAYAKE</h4>
+                                    <p className="trainer-role">YOGA INSTRUCTOR</p>
+                                    <p className="trainer-story">Nethmi guides our mobility and recovery sessions, ensuring members maintain flexibility, reduce stress, and prevent injuries.</p>
+                                </div>
+                            </div>
+                            <div className="trainer-card">
+                                <div className="trainer-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=400&auto=format&fit=crop"
+                                        className="trainer-img" alt="Trainer 5" />
+                                </div>
+                                <div className="trainer-info">
+                                    <h4 className="trainer-name">MALITH JAYASURIYA</h4>
+                                    <p className="trainer-role">BODYBUILDING EXPERT</p>
+                                    <p className="trainer-story">Malith creates science-backed hypertrophy programs for members looking to sculpt their bodies and pack on lean muscle.</p>
+                                </div>
+                            </div>
+                            <div className="trainer-card">
+                                <div className="trainer-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=400&auto=format&fit=crop"
+                                        className="trainer-img" alt="Trainer 6" />
+                                </div>
+                                <div className="trainer-info">
+                                    <h4 className="trainer-name">SANDUNI MENDIS</h4>
+                                    <p className="trainer-role">KETTLEBELL SPECIALIST</p>
+                                    <p className="trainer-story">Specializing in dynamic functional workouts, Sanduni brings intense energy to every session to burn fat and build core stability.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -401,30 +417,7 @@ export default function Home() {
 
             </main>
 
-            {/* Footer */}
-            <footer className="footer">
-                <div className="container footer-container">
-                    <div className="footer-col">
-                        <a href="#" className="logo">
-                            <span className="logo-icon">&#x1F4AA;</span> FITTEX
-                        </a>
-                        <p className="footer-text mt-15">Aptent elementum nullam quas duis, natus tempus, sunt habitasse sunt
-                            beatae! Aptent enim dolorem aliquet.</p>
-                    </div>
-                    <div className="footer-col">
-                        <h4 className="footer-title">LET&apos;S GET STARTED!</h4>
-                        <p className="footer-text">Don&apos;t wait, start now!</p>
-                        <div style={{ marginTop: '20px' }}>
-                            <button className="btn btn-primary">JOIN NOW &rarr;</button>
-                        </div>
-                    </div>
-                </div>
-                <div className="footer-bottom">
-                    <div className="container">
-                        <p>&copy; 2026 FITTEX. All rights reserved.</p>
-                    </div>
-                </div>
-            </footer>
+            <Footer />
         </>
     );
 }
