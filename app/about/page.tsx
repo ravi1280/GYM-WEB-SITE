@@ -1,5 +1,6 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import { Flame, Users, Trophy } from "lucide-react";
 
 export default function About() {
     return (
@@ -8,7 +9,6 @@ export default function About() {
             <main>
                 <section className="about-hero">
                     <div className="container text-center">
-                        <span className="section-subtitle">OUR STORY</span>
                         <h1 className="hero-title-modern">
                             FITNESS <span className="text-highlight">BEYOND</span> LIMITS
                         </h1>
@@ -40,17 +40,17 @@ export default function About() {
 
                         <div className="core-values-grid mt-50">
                             <div className="value-card">
-                                <div className="value-icon">&#x1F525;</div>
+                                <div className="value-icon"><Flame size={48} color="#d4f20f" /></div>
                                 <h3>DEDICATION</h3>
                                 <p>We are relentlessly committed to your goals and pushing past boundaries every day.</p>
                             </div>
                             <div className="value-card">
-                                <div className="value-icon">&#x1F91D;</div>
+                                <div className="value-icon"><Users size={48} color="#d4f20f" /></div>
                                 <h3>COMMUNITY</h3>
                                 <p>You aren't just joining a gym; you are becoming part of an elite, supportive family.</p>
                             </div>
                             <div className="value-card">
-                                <div className="value-icon">&#x1F3C6;</div>
+                                <div className="value-icon"><Trophy size={48} color="#d4f20f" /></div>
                                 <h3>EXCELLENCE</h3>
                                 <p>From our equipment to our coaching staff, we accept nothing short of world-class.</p>
                             </div>

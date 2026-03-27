@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import { Flame, Dumbbell, Users, Trophy, Check, Phone, ArrowUpRight, ArrowRight, Play } from "lucide-react";
 
 export default function Home() {
     return (
@@ -25,8 +26,8 @@ export default function Home() {
                                 Experience world-class equipment, expert trainers, and a motivating atmosphere.
                             </p>
                             <div className="hero-cta-modern">
-                                <button className="btn btn-primary btn-lg">JOIN FITTEX NOW &rarr;</button>
-                                <button className="btn btn-outline btn-lg">WATCH VIDEO &#x25B6;</button>
+                                <button className="btn btn-primary btn-lg">JOIN FITTEX NOW <ArrowRight size={18} style={{ display: 'inline', marginLeft: '8px' }} /></button>
+                                <button className="btn btn-outline btn-lg">WATCH VIDEO <Play size={16} fill="white" style={{ display: 'inline', marginLeft: '8px' }} /></button>
                             </div>
                             <div className="hero-metrics">
                                 <div className="metric">
@@ -51,14 +52,14 @@ export default function Home() {
                                     alt="Bodybuilder" className="hero-modern-img" />
 
                                 <div className="glass-card absolute-card-1">
-                                    <span className="badge-icon">&#x1F525;</span>
+                                    <span className="badge-icon"><Flame size={20} fill="black" /></span>
                                     <div className="glass-text">
                                         <strong>580 Kcal</strong><br /><span>Burned today</span>
                                     </div>
                                 </div>
 
                                 <div className="glass-card absolute-card-2">
-                                    <span className="badge-icon">&#x1F3CB;</span>
+                                    <span className="badge-icon"><Dumbbell size={20} fill="black" /></span>
                                     <div className="glass-text">
                                         <strong>20 Poses</strong><br /><span>Completed</span>
                                     </div>
@@ -73,7 +74,7 @@ export default function Home() {
                     <div className="container stats-container">
                         <div className="stat-card">
                             <div className="stat-icon-wrapper">
-                                <span className="stat-icon">&#x1F46A;</span>
+                                <span className="stat-icon"><Users size={28} /></span>
                             </div>
                             <div className="stat-info">
                                 <h3 className="stat-title">HAPPY ISLANDWIDE<br />CUSTOMERS</h3>
@@ -82,7 +83,7 @@ export default function Home() {
                         </div>
                         <div className="stat-card">
                             <div className="stat-icon-wrapper">
-                                <span className="stat-icon">&#x1F3CB;</span>
+                                <span className="stat-icon"><Dumbbell size={28} /></span>
                             </div>
                             <div className="stat-info">
                                 <h3 className="stat-title">ADVANCED GYM<br />EQUIPMENTS</h3>
@@ -91,7 +92,7 @@ export default function Home() {
                         </div>
                         <div className="stat-card">
                             <div className="stat-icon-wrapper">
-                                <span className="stat-icon">&#x1F3C3;</span>
+                                <span className="stat-icon"><Trophy size={28} /></span>
                             </div>
                             <div className="stat-info">
                                 <h3 className="stat-title">QUALIFIED EXPERT<br />TRAINERS</h3>
@@ -110,7 +111,7 @@ export default function Home() {
                             <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=400&auto=format&fit=crop"
                                 className="img-overlay" alt="About Gym 2" />
                             <div className="play-btn">
-                                <span className="play-icon">&#x25B6;</span>
+                                <span className="play-icon"><Play size={32} fill="black" /></span>
                             </div>
                             <div className="experience-badge">
                                 <span className="exp-number">25<span className="text-highlight">+</span></span>
@@ -123,12 +124,12 @@ export default function Home() {
                             <p className="section-text">Quam elementum nullam quas duis, natus tempus, sunt habitasse sunt beatae!
                                 Aptent enim dolorem aliquet saepe aliquam donec. Dignissimos voluptatum officia dolorem.</p>
                             <ul className="about-features">
-                                <li><span className="check-icon">&#x2714;</span> MODERN FACILITIES</li>
-                                <li><span className="check-icon">&#x2714;</span> EXPERT TEAM</li>
-                                <li><span className="check-icon">&#x2714;</span> DIVERSE OFFERING</li>
-                                <li><span className="check-icon">&#x2714;</span> FITNESS FOCUS</li>
+                                <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> MODERN FACILITIES</li>
+                                <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> EXPERT TEAM</li>
+                                <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> DIVERSE OFFERING</li>
+                                <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> FITNESS FOCUS</li>
                             </ul>
-                            <Link href="/about" className="btn btn-primary">MORE ABOUT US &rarr;</Link>
+                            <Link href="/about" className="btn btn-primary">MORE ABOUT US <ArrowRight size={18} style={{ display: 'inline', marginLeft: '8px' }} /></Link>
                         </div>
                     </div>
                 </section>
@@ -146,8 +147,8 @@ export default function Home() {
                                     magnis ea nec parturient, iste odio, accumsan distinctio quibusdam nonummy placeat,
                                     habitasse sit.</p>
                                 <div className="services-cta">
-                                    <Link href="/services" className="btn btn-primary">MORE SERVICES &rarr;</Link>
-                                    <button className="btn btn-outline">CONTACT US &#x1F4DE;</button>
+                                    <Link href="/services" className="btn btn-primary">MORE SERVICES <ArrowRight size={18} style={{ display: 'inline', marginLeft: '8px' }} /></Link>
+                                    <button className="btn btn-outline">CONTACT US <Phone size={18} style={{ display: 'inline', marginLeft: '8px' }} /></button>
                                 </div>
                             </div>
                         </div>
@@ -155,7 +156,7 @@ export default function Home() {
                         <div className="services-grid">
                             <div className="service-card card-1">
                                 <div className="card-overlay"></div>
-                                <div className="card-arrow">&#x2197;</div>
+                                <div className="card-arrow"><ArrowUpRight size={24} /></div>
                                 <div className="card-content">
                                     <h3 className="card-title">ONLINE PERSONAL<br />TRAINING CLASS</h3>
                                     <span className="card-number">01</span>
@@ -163,7 +164,7 @@ export default function Home() {
                             </div>
                             <div className="service-card card-2">
                                 <div className="card-overlay"></div>
-                                <div className="card-arrow">&#x2197;</div>
+                                <div className="card-arrow"><ArrowUpRight size={24} /></div>
                                 <div className="card-content">
                                     <h3 className="card-title">FUNCTIONAL<br />FITNESS TRAINING</h3>
                                     <span className="card-number">02</span>
@@ -171,7 +172,7 @@ export default function Home() {
                             </div>
                             <div className="service-card card-3">
                                 <div className="card-overlay"></div>
-                                <div className="card-arrow">&#x2197;</div>
+                                <div className="card-arrow"><ArrowUpRight size={24} /></div>
                                 <div className="card-content">
                                     <h3 className="card-title">WEIGHT LOSS<br />COACHING CLASS</h3>
                                     <span className="card-number">03</span>
@@ -201,7 +202,7 @@ export default function Home() {
                                 <div className="pr-right">
                                     <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=150&auto=format&fit=crop"
                                         className="pr-img" alt="Trainer" />
-                                    <button className="pr-btn">&#x2192;</button>
+                                    <button className="pr-btn"><ArrowRight size={20} /></button>
                                 </div>
                             </Link>
                             <Link href="/programs" className="program-row">
@@ -215,7 +216,7 @@ export default function Home() {
                                 <div className="pr-right">
                                     <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=150&auto=format&fit=crop"
                                         className="pr-img" alt="Trainer" />
-                                    <button className="pr-btn">&#x2192;</button>
+                                    <button className="pr-btn"><ArrowRight size={20} /></button>
                                 </div>
                             </Link>
                             <Link href="/programs" className="program-row">
@@ -229,7 +230,7 @@ export default function Home() {
                                 <div className="pr-right">
                                     <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=150&auto=format&fit=crop"
                                         className="pr-img" alt="Trainer" />
-                                    <button className="pr-btn">&#x2192;</button>
+                                    <button className="pr-btn"><ArrowRight size={20} /></button>
                                 </div>
                             </Link>
                             <Link href="/programs" className="program-row">
@@ -243,7 +244,7 @@ export default function Home() {
                                 <div className="pr-right">
                                     <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?q=80&w=150&auto=format&fit=crop"
                                         className="pr-img" alt="Trainer" />
-                                    <button className="pr-btn">&#x2192;</button>
+                                    <button className="pr-btn"><ArrowRight size={20} /></button>
                                 </div>
                             </Link>
                         </div>
@@ -267,12 +268,12 @@ export default function Home() {
                                 <h3 className="pricing-price">Rs. 3,500 <span className="pricing-period">/ MONTH</span></h3>
                                 <div className="pricing-divider"></div>
                                 <ul className="pricing-features">
-                                    <li><span className="check-icon">&#x2714;</span> 1 Day Pass</li>
-                                    <li><span className="check-icon">&#x2714;</span> Free WiFi</li>
-                                    <li><span className="check-icon">&#x2714;</span> 1 Group Class</li>
-                                    <li><span className="check-icon">&#x2714;</span> Fitness Orientation</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> 1 Day Pass</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> Free WiFi</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> 1 Group Class</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> Fitness Orientation</li>
                                 </ul>
-                                <button className="btn btn-outline btn-block mt-30">CHOOSE PLAN &rarr;</button>
+                                <button className="btn btn-outline btn-block mt-30">CHOOSE PLAN <ArrowRight size={18} style={{ display: 'inline', marginLeft: '8px' }} /></button>
                             </div>
 
                             {/* Pro Plan */}
@@ -281,12 +282,12 @@ export default function Home() {
                                 <h3 className="pricing-price">Rs. 55,000 <span className="pricing-period">/ 6 MONTHS</span></h3>
                                 <div className="pricing-divider"></div>
                                 <ul className="pricing-features">
-                                    <li><span className="check-icon">&#x2714;</span> All Classes Included</li>
-                                    <li><span className="check-icon">&#x2714;</span> Personal Trainer</li>
-                                    <li><span className="check-icon">&#x2714;</span> Diet Plan Included</li>
-                                    <li><span className="check-icon">&#x2714;</span> Fitness Orientation</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> All Classes Included</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> Personal Trainer</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> Diet Plan Included</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> Fitness Orientation</li>
                                 </ul>
-                                <button className="btn btn-primary btn-block mt-30">CHOOSE PLAN &rarr;</button>
+                                <button className="btn btn-primary btn-block mt-30">CHOOSE PLAN <ArrowRight size={18} style={{ display: 'inline', marginLeft: '8px' }} /></button>
                             </div>
 
                             {/* Elite Plan */}
@@ -294,12 +295,12 @@ export default function Home() {
                                 <h3 className="pricing-price">Rs. 89,000 <span className="pricing-period">/ 1 YEAR</span></h3>
                                 <div className="pricing-divider"></div>
                                 <ul className="pricing-features">
-                                    <li><span className="check-icon">&#x2714;</span> All Classes Included</li>
-                                    <li><span className="check-icon">&#x2714;</span> Access to all clubs</li>
-                                    <li><span className="check-icon">&#x2714;</span> Guest Passes</li>
-                                    <li><span className="check-icon">&#x2714;</span> Massage Therapy Included</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> All Classes Included</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> Access to all clubs</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> Guest Passes</li>
+                                    <li><span className="check-icon"><Check size={12} strokeWidth={3} /></span> Massage Therapy Included</li>
                                 </ul>
-                                <button className="btn btn-outline btn-block mt-30">CHOOSE PLAN &rarr;</button>
+                                <button className="btn btn-outline btn-block mt-30">CHOOSE PLAN <ArrowRight size={18} style={{ display: 'inline', marginLeft: '8px' }} /></button>
                             </div>
                         </div>
                     </div>
@@ -409,7 +410,7 @@ export default function Home() {
                                         <option>Bodybuilding</option>
                                     </select>
                                 </div>
-                                <button type="submit" className="btn btn-primary mt-15">SEND MESSAGE &rarr;</button>
+                                <button type="submit" className="btn btn-primary mt-15">SEND MESSAGE <ArrowRight size={18} style={{ display: 'inline', marginLeft: '8px' }} /></button>
                             </form>
                         </div>
                     </div>

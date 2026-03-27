@@ -1,5 +1,6 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import { Check } from "lucide-react";
 
 export default function Programs() {
     return (
@@ -8,7 +9,6 @@ export default function Programs() {
             <main>
                 <section className="about-hero">
                     <div className="container text-center">
-                        <span className="section-subtitle">OUR TRAINING</span>
                         <h1 className="hero-title-modern">
                             ELITE <span className="text-highlight">PROGRAMS</span>
                         </h1>
@@ -30,9 +30,9 @@ export default function Programs() {
                                         Our signature muscle-building program designed by national champions. Focus on volume, intensity, and perfect form to sculpt your physique.
                                     </p>
                                     <ul className="program-features">
-                                        <li><span>&#x2713;</span> Custom Workout Split</li>
-                                        <li><span>&#x2713;</span> Weekly Progress Tracking</li>
-                                        <li><span>&#x2713;</span> Nutritional Guidance</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Custom Workout Split</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Weekly Progress Tracking</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Nutritional Guidance</li>
                                     </ul>
                                     <button className="btn btn-primary mt-30">ENROLL NOW</button>
                                 </div>
@@ -49,9 +49,9 @@ export default function Programs() {
                                         Master the big three: Squat, Bench, and Deadlift. This program is for those who want to move heavy weight and build raw, functional power.
                                     </p>
                                     <ul className="program-features">
-                                        <li><span>&#x2713;</span> Periodized Programming</li>
-                                        <li><span>&#x2713;</span> Form Optimization</li>
-                                        <li><span>&#x2713;</span> Competition Prep</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Periodized Programming</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Form Optimization</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Competition Prep</li>
                                     </ul>
                                     <button className="btn btn-primary mt-30">ENROLL NOW</button>
                                 </div>
@@ -68,9 +68,9 @@ export default function Programs() {
                                         A high-energy, cardio-focused program designed to torch calories and improve athletic conditioning through HIIT and steady-state work.
                                     </p>
                                     <ul className="program-features">
-                                        <li><span>&#x2713;</span> Metabolic Training</li>
-                                        <li><span>&#x2713;</span> Calorie Tracking</li>
-                                        <li><span>&#x2713;</span> Lifestyle Coaching</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Metabolic Training</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Calorie Tracking</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Lifestyle Coaching</li>
                                     </ul>
                                     <button className="btn btn-primary mt-30">ENROLL NOW</button>
                                 </div>
@@ -87,9 +87,9 @@ export default function Programs() {
                                         Focus on recovery and longevity. Improve your range of motion, reduce pain, and find mental clarity through guided movement.
                                     </p>
                                     <ul className="program-features">
-                                        <li><span>&#x2713;</span> Flexibility Training</li>
-                                        <li><span>&#x2713;</span> Stress Reduction</li>
-                                        <li><span>&#x2713;</span> Injury Prevention</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Flexibility Training</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Stress Reduction</li>
+                                        <li><span><Check size={14} className="text-highlight" style={{ display: 'inline', marginRight: '8px' }} /></span> Injury Prevention</li>
                                     </ul>
                                     <button className="btn btn-primary mt-30">ENROLL NOW</button>
                                 </div>

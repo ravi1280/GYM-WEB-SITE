@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Dumbbell } from "lucide-react";
 
 export default function Footer() {
     return (
@@ -6,7 +7,7 @@ export default function Footer() {
             <div className="container footer-container">
                 <div className="footer-col">
                     <Link href="/" className="logo">
-                        <span className="logo-icon">&#x1F4AA;</span> FITTEX
+                        <span className="logo-icon"><Dumbbell size={24} /></span> FITTEX
                     </Link>
                     <p className="footer-text mt-15">Providing world-class fitness experiences across Sri Lanka with state-of-the-art equipment and expert guidance.</p>
                 </div>

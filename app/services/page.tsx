@@ -1,5 +1,6 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import { Monitor, Dumbbell, Apple, Flower2, Zap, Activity } from "lucide-react";
 
 export default function Services() {
     return (
@@ -8,7 +9,6 @@ export default function Services() {
             <main>
                 <section className="about-hero">
                     <div className="container text-center">
-                        <span className="section-subtitle">WHAT WE OFFER</span>
                         <h1 className="hero-title-modern">
                             PREMIUM <span className="text-highlight">SERVICES</span>
                         </h1>
@@ -32,7 +32,7 @@ export default function Services() {
                             <div className="service-card card-1">
                                 <div className="card-overlay"></div>
                                 <div className="service-content">
-                                    <div className="service-icon">&#x1F4BB;</div>
+                                    <div className="service-icon"><Monitor size={48} color="#d4f20f" /></div>
                                     <h3 className="service-title">ONLINE PERSONAL TRAINING</h3>
                                     <p className="service-desc">Get customized workout plans and nutritional guidance tailored to your specific goals, wherever you are in the world.</p>
                                     <a href="#" className="service-link">LEARN MORE &rarr;</a>
@@ -42,7 +42,7 @@ export default function Services() {
                             <div className="service-card card-2">
                                 <div className="card-overlay"></div>
                                 <div className="service-content">
-                                    <div className="service-icon">&#x1F3CB;</div>
+                                    <div className="service-icon"><Dumbbell size={48} color="#d4f20f" /></div>
                                     <h3 className="service-title">FUNCTIONAL FITNESS</h3>
                                     <p className="service-desc">Train your body for real-life movements. Build core strength, agility, and endurance with our high-intensity functional classes.</p>
                                     <a href="#" className="service-link">LEARN MORE &rarr;</a>
@@ -52,7 +52,7 @@ export default function Services() {
                             <div className="service-card card-3">
                                 <div className="card-overlay"></div>
                                 <div className="service-content">
-                                    <div className="service-icon">&#x1F34E;</div>
+                                    <div className="service-icon"><Apple size={48} color="#d4f20f" /></div>
                                     <h3 className="service-title">WEIGHT LOSS COACHING</h3>
                                     <p className="service-desc">A combination of strategic cardiovascular training and expert nutritional tracking to help you shed fat efficiently and sustainably.</p>
                                     <a href="#" className="service-link">LEARN MORE &rarr;</a>
@@ -63,7 +63,7 @@ export default function Services() {
                             <div className="service-card card-4">
                                 <div className="card-overlay"></div>
                                 <div className="service-content">
-                                    <div className="service-icon">&#x1F9D8;</div>
+                                    <div className="service-icon"><Flower2 size={48} color="#d4f20f" /></div>
                                     <h3 className="service-title">YOGA & MOBILITY</h3>
                                     <p className="service-desc">Enhance your flexibility, reduce stress, and improve your mind-body connection with our immersive weekly yoga sessions.</p>
                                     <a href="#" className="service-link">LEARN MORE &rarr;</a>
@@ -73,7 +73,7 @@ export default function Services() {
                             <div className="service-card card-5">
                                 <div className="card-overlay"></div>
                                 <div className="service-content">
-                                    <div className="service-icon">&#x1F525;</div>
+                                    <div className="service-icon"><Zap size={48} color="#d4f20f" /></div>
                                     <h3 className="service-title">HIIT BOOTCAMPS</h3>
                                     <p className="service-desc">Burn maximum colories in minimal time with our intense cardio-driven bootcamp training environments.</p>
                                     <a href="#" className="service-link">LEARN MORE &rarr;</a>
@@ -83,7 +83,7 @@ export default function Services() {
                             <div className="service-card card-6">
                                 <div className="card-overlay"></div>
                                 <div className="service-content">
-                                    <div className="service-icon">&#x1F9AA;</div>
+                                    <div className="service-icon"><Activity size={48} color="#d4f20f" /></div>
                                     <h3 className="service-title">MUSCLE RECOVERY</h3>
                                     <p className="service-desc">Access our premium saunas, cold plunges, and sports massage therapists to accelerate your post-workout recovery.</p>
                                     <a href="#" className="service-link">LEARN MORE &rarr;</a>

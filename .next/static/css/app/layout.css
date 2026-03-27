@@ -637,7 +637,7 @@ h6 {
     opacity: 0;
     animation-delay: 0.4s;
     background: rgba(255, 255, 255, 0.02);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: none;
     padding: 20px 30px;
     border-radius: 20px;
     width: 100%;
@@ -717,7 +717,7 @@ h6 {
     background: rgba(20, 24, 28, 0.65);
     backdrop-filter: blur(24px);
     -webkit-backdrop-filter: blur(24px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: none;
     padding: 15px 20px;
     border-radius: 16px;
     display: flex;
@@ -940,14 +940,14 @@ h6 {
     background: rgba(20, 24, 28, 0.6);
     -webkit-backdrop-filter: blur(20px);
             backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: none;
     border-radius: 20px;
     padding: 30px 25px;
     display: flex;
     align-items: center;
     gap: 20px;
     transition: transform var(--transition-medium), border-color var(--transition-fast);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
     position: relative;
     overflow: hidden;
 }
@@ -966,7 +966,6 @@ h6 {
 
 .stat-card:hover {
     transform: translateY(-8px);
-    border-color: rgba(212, 242, 15, 0.3);
 }
 
 .stat-card:hover::before {
@@ -1227,14 +1226,13 @@ h6 {
     padding: 30px;
     background-size: cover;
     background-position: center;
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    transition: transform var(--transition-medium), border-color var(--transition-medium);
+    border: none;
+    transition: transform var(--transition-medium), border-color var(--transition-medium), box-shadow var(--transition-medium);
     cursor: pointer;
 }
 
 .service-card:hover {
     transform: translateY(-10px);
-    border-color: var(--primary-color);
 }
 
 .card-1 {
@@ -1357,7 +1355,7 @@ h6 {
 
 .program-row {
     background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: none;
     border-radius: 15px;
     padding: 20px 30px;
     display: flex;
@@ -1470,7 +1468,7 @@ h6 {
 
 .pricing-card {
     background: rgba(255, 255, 255, 0.02);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: none;
     border-radius: 20px;
     padding: 40px 30px;
     text-align: left;
@@ -1559,7 +1557,7 @@ h6 {
     background: rgba(20, 24, 28, 0.6);
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: none;
     border-radius: 20px;
     overflow: hidden;
     text-align: left;
@@ -1571,8 +1569,7 @@ h6 {
 
 .trainer-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(212, 242, 15, 0.1);
-    border-color: rgba(212, 242, 15, 0.3);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
 }
 
 .trainer-img-wrapper {
@@ -1678,16 +1675,100 @@ h6 {
     border-radius: 10px;
     color: var(--text-light);
     font-family: var(--font-body);
-    transition: border-color var(--transition-fast);
+    transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+select.form-control {
+    -moz-appearance: none;
+         appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23d4f20f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 18px;
+    padding-right: 45px;
+    cursor: pointer;
+}
+
+select.form-control option {
+    background-color: #1a1e22;
+    color: #fff;
+    padding: 10px;
 }
 
 .form-control:focus {
     outline: none;
     border-color: var(--primary-color);
+    background: rgba(255, 255, 255, 0.08);
 }
 
 .mt-15 {
     margin-top: 15px;
+}
+
+.mt-30 {
+    margin-top: 30px;
+}
+
+.mt-50 {
+    margin-top: 50px;
+}
+
+/* --- CONTACT PAGE SPECIFIC --- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 30px;
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+.contact-info-card {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform var(--transition-medium);
+}
+
+.contact-info-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.contact-info-icon {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.contact-info-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.contact-info-card p {
+    color: var(--text-muted);
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 450px;
+    background: #1a1e22;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    overflow: hidden;
+    position: relative;
+}
+
+.map-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6;
 }
 
 /* --- FOOTER --- */
@@ -1799,13 +1880,12 @@ h6 {
     -webkit-backdrop-filter: blur(15px);
     padding: 40px 30px;
     border-radius: 20px;
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: none;
     transition: transform var(--transition-medium), border-color var(--transition-medium);
 }
 
 .value-card:hover {
     transform: translateY(-10px);
-    border-color: rgba(212, 242, 15, 0.3);
 }
 
 .value-icon {
@@ -1837,7 +1917,7 @@ h6 {
     background: rgba(20, 24, 28, 0.6);
     -webkit-backdrop-filter: blur(15px);
             backdrop-filter: blur(15px);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: none;
     border-radius: 24px;
     overflow: hidden;
     transition: transform var(--transition-medium);
